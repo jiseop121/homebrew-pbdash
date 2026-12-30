@@ -5,20 +5,20 @@
 class Pbdash < Formula
   desc "Read-only CLI viewer for PocketBase instances"
   homepage "https://github.com/jiseop121/pbdash"
-  version "0.7.4"
+  version "0.8.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jiseop121/pbdash/releases/download/v0.7.4/pbdash-v0.7.4-darwin-amd64.tar.gz"
-      sha256 "9a254e9f6ea2299d49ac78de039c30d99a8ce4cc9cc282f7e460cab6763406b0"
+      url "https://github.com/jiseop121/pbdash/releases/download/v0.8.0/pbdash-v0.8.0-darwin-amd64.tar.gz"
+      sha256 "4cf8d16b26396a9350a83c13b0433422217a5e9344dc80ac0ea43e878246fb42"
 
       define_method(:install) do
         bin.install "pbdash"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jiseop121/pbdash/releases/download/v0.7.4/pbdash-v0.7.4-darwin-arm64.tar.gz"
-      sha256 "870c27d2afd2860b81b3e6391d44007a99a7e8d5d958fcd00455ca0ef53b0d1b"
+      url "https://github.com/jiseop121/pbdash/releases/download/v0.8.0/pbdash-v0.8.0-darwin-arm64.tar.gz"
+      sha256 "1428bcdad9b91e4ec72bedecace9a4592807addeabfaf176bccb1e329512afb0"
 
       define_method(:install) do
         bin.install "pbdash"
@@ -28,15 +28,15 @@ class Pbdash < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jiseop121/pbdash/releases/download/v0.7.4/pbdash-v0.7.4-linux-amd64.tar.gz"
-      sha256 "33248d14732295ed1f183b8eb52adf257c6d7de05fad0592ea3ae8ce43adfdce"
+      url "https://github.com/jiseop121/pbdash/releases/download/v0.8.0/pbdash-v0.8.0-linux-amd64.tar.gz"
+      sha256 "feeec87899740843bf33e1edd58ea554acedbe6676e92201601914ddb7aef878"
       define_method(:install) do
         bin.install "pbdash"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jiseop121/pbdash/releases/download/v0.7.4/pbdash-v0.7.4-linux-arm64.tar.gz"
-      sha256 "21ed34a4508f5382eedea72a58b3862d08e895dd926753c243cd4a69d990e1a1"
+      url "https://github.com/jiseop121/pbdash/releases/download/v0.8.0/pbdash-v0.8.0-linux-arm64.tar.gz"
+      sha256 "72f922cb7cb5cca9bf9c7d8f7635b79c25fbedc9afc1d6069a336d03d36beecd"
       define_method(:install) do
         bin.install "pbdash"
       end
